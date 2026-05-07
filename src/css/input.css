@@ -246,4 +246,44 @@
   .copyright {
     @apply mt-12 border-t border-[#d9d9d9] pt-8 text-sm text-black;
   }
+
+  .cart-overlay {
+    @apply fixed inset-0 z-[90] hidden bg-black/40;
+  }
+
+  .cart-sidebar {
+    @apply fixed right-0 top-0 z-[100] h-full w-full max-w-[420px] translate-x-full bg-white px-8 py-7 shadow-xl transition duration-300;
+  }
+
+  .cart-check:checked ~ .cart-overlay {
+    @apply block;
+  }
+
+  .cart-check:checked ~ .cart-sidebar {
+    @apply translate-x-0;
+  }
+
+  .cart-item {
+    @apply flex items-center gap-4 border-b border-[#f0f0f0] py-5;
+  }
+
+  .cart-item-img {
+    @apply h-20 w-20 rounded-lg bg-[#f9f1e7] object-contain p-2;
+  }
+
+  .cart-item-title {
+    @apply text-sm font-medium text-black;
+  }
+
+  .cart-item-price {
+    @apply mt-2 text-xs text-[#b88e2f];
+  }
+
+  .cart-close {
+    @apply cursor-pointer text-xl text-[#9f9f9f] transition hover:text-black;
+  }
+
+  .cart-bottom-btn {
+    @apply rounded-full border border-black px-6 py-2 text-xs transition hover:bg-black hover:text-white;
+  }
 }

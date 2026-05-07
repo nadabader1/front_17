@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Furniro</title>
+  <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body>
+  <main class="mx-auto max-w-[1440px] bg-white">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+      <div class="container row min-h-20 justify-between gap-4">
+
+        <a href="./index.html" class="row gap-2">
+          <img src="./img/Meubel House_Logos-05.png" alt="Furniro logo" class="h-8 w-8 object-contain">
+          <span class="text-2xl font-bold text-black sm:text-[28px]">Furniro</span>
+        </a>
+
+        <nav class="hidden items-center gap-10 md:flex lg:gap-16">
+          <a href="./index.html" class="nav-link">Home</a>
+          <a href="#" class="nav-link">Shop</a>
+          <a href="#" class="nav-link">About</a>
+          <a href="#" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="row gap-4 sm:gap-5 lg:gap-6">
+          <a href="#" aria-label="Account">
+            <img src="./img/mdi_account-alert-outline.png" alt="Account" class="icon-img">
+          </a>
+
+          <a href="#" aria-label="Search">
+            <img src="./img/akar-icons_search.png" alt="Search" class="icon-img">
+          </a>
+
+          <a href="#" aria-label="Wishlist">
+            <img src="./img/akar-icons_heart.png" alt="Heart" class="icon-img">
+          </a>
+
+          <a href="./cart.html" aria-label="Cart">
+            <img src="./img/ant-design_shopping-cart-outlined.png" alt="Cart" class="icon-img">
+          </a>
+        </div>
+
+      </div>
+
+      <nav class="border-t border-gray-100 py-3 md:hidden">
+        <div class="container row justify-center gap-8 text-xs font-medium text-black">
+          <a href="./index.html" class="transition hover:text-[#b88e2f]">Home</a>
+          <a href="#" class="transition hover:text-[#b88e2f]">Shop</a>
+          <a href="#" class="transition hover:text-[#b88e2f]">About</a>
+          <a href="#" class="transition hover:text-[#b88e2f]">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Cart Hero -->
+    <section
+      class="relative flex min-h-[260px] items-center justify-center bg-cover bg-center"
+      style="background-image: url('./img/cart-bg.png');"
+    >
+      <div class="absolute inset-0 bg-white/45"></div>
+
+      <div class="relative text-center">
+        <img src="./img/Meubel House_Logos-05.png" alt="Furniro icon" class="mx-auto h-9 w-9 object-contain">
+
+        <h1 class="mt-2 text-[36px] font-medium text-black sm:text-[48px]">
+          Cart
+        </h1>
+
+        <div class="mt-2 row justify-center gap-2 text-sm">
+          <a href="./index.html" class="font-medium text-black">Home</a>
+          <span>›</span>
+          <span class="text-black">Cart</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Content -->
+    <section class="py-12 sm:py-16">
+      <div class="container grid gap-8 lg:grid-cols-[2fr_1fr]">
+
+        <div class="overflow-x-auto">
+
+          <div class="grid min-w-[720px] grid-cols-[1.5fr_1fr_1fr_1fr_40px] bg-[#f9f1e7] px-6 py-4 text-sm font-medium text-black">
+            <span>Product</span>
+            <span>Price</span>
+            <span>Quantity</span>
+            <span>Subtotal</span>
+            <span></span>
+          </div>
+
+          <div class="grid min-w-[720px] grid-cols-[1.5fr_1fr_1fr_1fr_40px] items-center px-6 py-8 text-sm">
+
+            <div class="row gap-5">
+              <div class="flex h-24 w-24 items-center justify-center rounded-lg bg-[#f9f1e7] p-3">
+                <img src="./img/single-main.png" alt="Asgaard sofa" class="h-full w-full object-contain">
+              </div>
+
+              <h3 class="text-[#9f9f9f]">
+                Asgaard sofa
+              </h3>
+            </div>
+
+            <p class="text-[#9f9f9f]">
+              Rs. 250,000.00
+            </p>
+
+            <div>
+              <input
+                type="number"
+                value="1"
+                min="1"
+                class="h-8 w-8 rounded border border-[#9f9f9f] text-center text-sm outline-none"
+              >
+            </div>
+
+            <p class="font-medium text-black">
+              Rs. 250,000.00
+            </p>
+
+            <button class="text-xl text-[#b88e2f] transition hover:text-black">
+              🗑
+            </button>
+
+          </div>
+
+        </div>
+
+        <aside class="bg-[#f9f1e7] px-8 py-8 text-center lg:min-h-[390px]">
+          <h2 class="text-[28px] font-semibold text-black">
+            Cart Totals
+          </h2>
+
+          <div class="mx-auto mt-10 max-w-[260px] space-y-6 text-sm">
+            <div class="flex items-center justify-between gap-8">
+              <span class="font-medium text-black">Subtotal</span>
+              <span class="text-[#9f9f9f]">Rs. 250,000.00</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-8">
+              <span class="font-medium text-black">Total</span>
+              <span class="text-lg font-medium text-[#b88e2f]">Rs. 250,000.00</span>
+            </div>
+          </div>
+
+          <a href="#" class="mx-auto mt-10 block w-fit rounded-xl border border-black px-14 py-4 text-sm transition hover:bg-black hover:text-white">
+            Check Out
+          </a>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="bg-[#faf3ea] py-10 sm:py-12">
+      <div class="container grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div class="row gap-4">
+          <div class="text-4xl">🏆</div>
+          <div>
+            <h3 class="text-lg font-semibold text-[#242424]">High Quality</h3>
+            <p class="text-sm text-[#898989]">crafted from top materials</p>
+          </div>
+        </div>
+
+        <div class="row gap-4">
+          <div class="text-4xl">✅</div>
+          <div>
+            <h3 class="text-lg font-semibold text-[#242424]">Warranty Protection</h3>
+            <p class="text-sm text-[#898989]">Over 2 years</p>
+          </div>
+        </div>
+
+        <div class="row gap-4">
+          <div class="text-4xl">📦</div>
+          <div>
+            <h3 class="text-lg font-semibold text-[#242424]">Free Shipping</h3>
+            <p class="text-sm text-[#898989]">Order over 150 $</p>
+          </div>
+        </div>
+
+        <div class="row gap-4">
+          <div class="text-4xl">🎧</div>
+          <div>
+            <h3 class="text-lg font-semibold text-[#242424]">24 / 7 Support</h3>
+            <p class="text-sm text-[#898989]">Dedicated support</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+
+        <div class="footer-content">
+
+          <div>
+            <h2 class="footer-title">Funiro.</h2>
+            <p class="footer-address">
+              400 University Drive Suite 200 Coral Gables,<br>
+              FL 33134 USA
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Links</h3>
+            <ul class="footer-list">
+              <li><a href="./index.html" class="footer-link">Home</a></li>
+              <li><a href="#" class="footer-link">Shop</a></li>
+              <li><a href="#" class="footer-link">About</a></li>
+              <li><a href="#" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Help</h3>
+            <ul class="footer-list">
+              <li><a href="#" class="footer-link">Payment Options</a></li>
+              <li><a href="#" class="footer-link">Returns</a></li>
+              <li><a href="#" class="footer-link">Privacy Policies</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Newsletter</h3>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Enter Your Email Address" class="newsletter-input">
+              <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+          </div>
+
+        </div>
+
+        <p class="copyright">
+          2023 funiro. All rights reserved
+        </p>
+
+      </div>
+    </footer>
+
+  </main>
+</body>
+</html>
